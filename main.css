@@ -1,0 +1,60 @@
+/*
+File: main.css
+GUI Assignment: We are assigned to created a multiplcation table using HTML, CSS, JavaScript, and JQuery. This file contains the decoration of the website
+Derek Garcia, UMass Lowell Computer Science, Derek_GarciaRodriguez@student.uml.edu
+Copyright (c) 2026 by Derek. All rights reserved. May be freely copied or excerpted for educational purposes with credit to the author.
+updated by DG on June 15, 2026 at 12:21 AM*/
+
+/*Entire Website*/
+body{
+    background-color: bisque;
+}
+
+/*The box around the inputs*/
+.input {
+    display: block;
+    float: left;
+    border: 1px solid black;
+    padding: 4px;
+}
+.input label{
+    display: block;
+}
+
+/*Multiplication Table*/
+#table_con {
+    max-width: 100%;
+    max-height: 500px;
+    overflow: auto;;
+}
+
+table {
+    border-collapse: collapse;    
+}
+/*Rows and Columns of the Multiplcation Table8*/
+th, td {
+    background-color: white;
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+}
+
+tr:first-child th {
+    background-color: aqua;
+}
+
+tr th:first-child {
+    background-color: aqua;
+}
+
+tr:nth-child(even) td {
+    background-color: orange;
+}
+tr:nth-child(odd) td {
+    background-color: white;
+}
+
+
+
+
+/*Source for the icon image: https://iconscout.com/icons/multiplication-tables */

@@ -4,6 +4,8 @@ GUI Assignment: We are assigned to created a multiplcation table using HTML, CSS
 Derek Garcia, UMass Lowell Computer Science, Derek_GarciaRodriguez@student.uml.edu
 Copyright (c) 2026 by Derek. All rights reserved. May be freely copied or excerpted for educational purposes with credit to the author.
 updated by DG on June 15, 2026 at 12:21 AM*/
+
+/*JQuery: Error Rule setup*/
 $("#Table").validate({
     rules: {
         min_col: {
